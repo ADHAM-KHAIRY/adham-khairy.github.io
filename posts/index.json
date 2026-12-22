@@ -1,5 +1,21 @@
 [
   {
+    "slug": "the-vendor-shipped-the-bug-the-deployment-made-it-critical",
+    "title": "The Vendor Shipped the Bug. The Deployment Made It Critical.",
+    "medium_url": "https://0xsponge.medium.com/the-vendor-shipped-the-bug-the-deployment-made-it-critical-020e38f9ffc0",
+    "date": "2026-12-21",
+    "date_label": "Dec 21, 2026",
+    "tags": [
+      "bug-bounty",
+      "xss-attack",
+      "cybersecurity"
+    ],
+    "excerpt": "A debug page that fetches from a server you name, on a database console nobody put a password on. Most of what I write up is somebody’s own code. This one isn’t. The injectable page ships with the database, so it landed…",
+    "thumbnail": "https://cdn-images-1.medium.com/max/1024/1*Q0453xcz1MKsSKEIRW1oKg.jpeg",
+    "minutes": 2,
+    "url": "posts/the-vendor-shipped-the-bug-the-deployment-made-it-critical.html"
+  },
+  {
     "slug": "my-input-wasnt-the-payload-it-was-the-address",
     "title": "My Input Wasn’t the Payload. It Was the Address.",
     "medium_url": "https://infosecwriteups.com/my-input-wasnt-the-payload-it-was-the-address-caf9b8a65bf5",
